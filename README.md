@@ -29,12 +29,12 @@ A browser-based live code IDE with separate HTML, CSS, and JavaScript editors an
 No build step needed. Just open `ide.html` in any modern browser.
 
 ```bash
-git clone https://github.com/middi870/nova-ide
-cd nova-ide
+git clone https://github.com/middi870/web_ide
+cd web_ide
 # open ide.html in your browser
 ```
 
-Or use it live at: **[middi870.github.io/nova-ide](https://middi870.github.io/nova-ide)**
+Or use it live at: **[middi870.github.io/web_ide/ide.html](https://middi870.github.io/web_ide/ide.html)**
 
 ---
 
